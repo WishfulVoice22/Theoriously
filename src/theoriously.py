@@ -1,4 +1,5 @@
 import pygame
+import piano
 
 def main():
 
@@ -8,7 +9,7 @@ def main():
     resolution = (1300, 800)
     screen = pygame.display.set_mode(resolution) # initializing window
 
-    
+    title = pygame.image.load("src/assets/Title.png").convert_alpha()
     
     
     #"Game" Loop
@@ -20,8 +21,9 @@ def main():
 
 
         blue = (200, 220, 230)
-        #       r,  g,  b
+        #       r,   g,   b
         screen.fill(blue)
+        screen.blit(title, (50,50))
 
 
         pygame.display.flip()
